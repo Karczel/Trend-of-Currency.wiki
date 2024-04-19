@@ -13,3 +13,6 @@ This plan is expected to continue into week 2, as I manage my time for this and 
 
 ## Week 2:
 If all is according to plan, I should have finished it by now, test usage and debug accordingly.
+
+update: Things did not went according to plan
+will try to lay out app structure by Sunday (21 April 2024)
