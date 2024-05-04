@@ -18,6 +18,7 @@ If all is according to plan, I should have finished it by now, test usage and de
 ### update: Things did not went according to plan
 will try to lay out app structure by Sunday (21 April 2024)
 
-### update: all features are applied with few changes from proposal. Application is ready for use (2 May 2024)
+### update: 
+all features are applied with few changes from proposal. Application is ready for use (2 May 2024)
 
 ## Milestone
