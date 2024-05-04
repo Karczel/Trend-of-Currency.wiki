@@ -2,9 +2,6 @@
 
 ## Development plan
 
-1. [Plan]()
-2. [Milestone]()
-
 ### There is ~ 3 weeks left until finals
 My approval is still pending, but I'm confident that my proposal shall pass soon.
 
