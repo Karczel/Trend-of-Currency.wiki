@@ -1,4 +1,4 @@
-# Trend of Currency
+# Trend of Currency<br/>
 [Project Proposal](https://github.com/Karczel/Trend-of-Currency/wiki/Project-proposal)<br/>
 [Development Plans](https://github.com/Karczel/Trend-of-Currency/wiki/Development-plans)<br/>
 [UML diagrams of the design](https://github.com/Karczel/Trend-of-Currency/wiki/Design-Documents-and-UML-Diagrams)<br/>
