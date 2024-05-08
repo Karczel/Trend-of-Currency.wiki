@@ -29,6 +29,10 @@
 | 8 May 2024 | 5 | Create all UMLs into nice legible charts |
 | 8 May 2024 | 5 | Wrap up GitHub page |
 
+
+***
+
+
 ## Dismissed features
 1. Cannot add images as an element in tree view other than first row
 2. Loading screen caused program to never finished loading
