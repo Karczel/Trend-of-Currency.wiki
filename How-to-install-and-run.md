@@ -28,7 +28,7 @@ python -m venv env
 
 Windows: <br/>
 ```
-.\env\Scripts\activate (concept)
+.\env\Scripts\activate (This is the concept)
 ```
 ```
 . env/bin/activate
@@ -39,7 +39,7 @@ Windows: <br/>
 pip install -r requirements.txt
  ```
 
-### run app.py in your Python virtual environment:<br/>
+### Run app.py in your Python virtual environment:<br/>
 ```
 python3 app.py
 ```
