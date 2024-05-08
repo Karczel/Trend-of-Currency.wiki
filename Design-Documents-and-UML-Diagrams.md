@@ -1,5 +1,6 @@
 # Class Diagram
-![Trend_of_Currency_UML](https://github.com/Karczel/Trend-of-Currency/assets/92095164/e071d610-92cb-4d7b-98d2-574830ab4c0b)
+![Trend of Currency UML](https://github.com/Karczel/Trend-of-Currency/assets/92095164/845f7d45-0333-4329-823e-90c8ac05bbe7)
+
 # Sequence Diagrams
 ![Start the application](https://github.com/Karczel/Trend-of-Currency/assets/92095164/ef9b449f-1613-49e4-ba38-5a7bb37dce71)
 ![Change page](https://github.com/Karczel/Trend-of-Currency/assets/92095164/20fe945c-245c-4892-bc97-198df20f0c79)
